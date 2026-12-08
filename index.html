@@ -11,36 +11,42 @@
         html, body {
             height: 100%;
             background: #0a0a0f;
-            color: #fefeff;
             font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif;
         }
-        main {
-            min-height: 100vh;
+        body {
             display: flex;
-            flex-direction: column;
             align-items: center;
             justify-content: center;
-            text-align: center;
-            padding: 40px 24px;
+            min-height: 100vh;
+            color: #fefeff;
         }
-        h1 { font-size: 3em; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 28px; }
-        ul { list-style: none; display: flex; flex-direction: column; gap: 14px; }
-        a { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 1.1em; }
-        a:hover { color: #fff; }
-        p.contact { margin-top: 40px; font-size: 0.9em; color: rgba(255,255,255,0.45); }
-        p.contact a { font-size: 1em; }
+        .container { text-align: center; padding: 40px 20px; width: 100%; max-width: 500px; }
+        h1 { font-size: 36px; font-weight: 700; margin-bottom: 40px; }
+        .links { display: flex; flex-direction: column; gap: 16px; }
+        .links a {
+            display: block;
+            color: #fefeff;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            padding: 18px 24px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.04);
+            transition: all 0.2s ease;
+        }
+        .links a:hover { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.2); }
     </style>
 </head>
 <body>
-    <main>
+    <div class="container">
         <h1>OctoEnt</h1>
-        <ul>
-            <li><a href="https://amicado.app/">Amicado</a></li>
-            <li><a href="/burnr-legal/">Burnr</a></li>
-            <li><a href="https://faxrapp.com/">Faxr</a></li>
-            <li><a href="/vidikon-legal/">Vidikon</a></li>
-        </ul>
-        <p class="contact"><a href="mailto:vlad@octoent.com">vlad@octoent.com</a></p>
-    </main>
+        <div class="links">
+            <a href="https://amicado.app/">Amicado</a>
+            <a href="/burnr-legal/">Burnr</a>
+            <a href="https://faxrapp.com/">Faxr</a>
+            <a href="/vidikon-legal/">Vidikon</a>
+        </div>
+    </div>
 </body>
 </html>
